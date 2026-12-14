@@ -16,6 +16,7 @@ vsp = vsp + grv;
 if(place_meeting(x, y+1, obj_wall)) && (key_jump){
 
     vsp = -10;
+    audio_play_sound(snd_jump, 1, false);
     
 }
 
@@ -39,8 +40,10 @@ if(place_meeting(x, y+vsp, obj_wall)){
 }
 y = y + vsp
 
-if (global.lifes) == 0
+if (global.lifes <= 0)
 {
+    audio_stop_sound(mus_game);
+    audio_play_sound(snd_gameover, 1, false);
     room_goto(Over)
 }
     

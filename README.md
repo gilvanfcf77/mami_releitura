@@ -11,6 +11,7 @@ Reinterpretation of the game Tax Avoiders, made with GameMaker Studio. You catch
   - **Step** runs player input, gravity, collision and spawning on every frame.
   - **Collision** applies the effects of money, taxes and hearts.
   - **Draw GUI** shows the coin and life counters, the controls on the home screen and the blinking "press space" prompts.
+- **Sound:** retro sound effects (coin, tax, lost money, heart, jump, game over) and a looping chiptune soundtrack, all synthesized by `audio/make_sounds.py` (Python + numpy). Run it to regenerate the `.wav` files, then copy them to `gms2/sounds/`.
 - **Global variables:** `global.coins` and `global.lifes` keep the score and lives.
 - **Random spawning:** on each step, `obj_controll` has a 2% chance of creating money, a 2% chance of creating a tax and a 0.2% chance of creating a heart, at a random horizontal position.
 - **Rooms:** `Start`, `Game` and `Over` are the home, gameplay and game over screens, at 800x600 and 30 steps per second.
