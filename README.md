@@ -2,6 +2,10 @@
 
 Reinterpretation of the game Tax Avoiders, made with GameMaker Studio. You catch falling money and dodge the taxes before you run out of lives.
 
+**Play it on GX.games:** [Fuja das Taxas](https://gx.games/games/aqf0ee/fuja-das-taxas/tracks/dcb8fe6d-cb0c-4eae-8d3c-ca95fd11ec5c/)
+
+![Fuja das Taxas cover](gxgames/cover_1920x1080.png)
+
 ## Technology
 
 - **GameMaker:** the game logic is written in GML, GameMaker's scripting language. The repository has two copies of the project:
@@ -41,6 +45,10 @@ The original project (`JogoMami.project.gmx`, in the root folder) opens only in 
 
 ## Publishing on GX.games
 
-1. In the IDE, set the target platform to **GX.games** and sign in with your Opera account.
-2. In **Game Options > GX.games**, create a new game.
-3. Click **Create Executable > Upload as Game**, then **Edit Game on Opera** to fill in the details and publish.
+The game is already registered on GX.games: its ID and team are saved in `gms2/options/operagx/`, so a new upload becomes a new version of the same game.
+
+1. In the IDE, set the target platform to **GX.games** and sign in with the Opera account that owns the game.
+2. Click **Create Executable > Upload as Game**.
+3. Click **Edit Game on Opera** to review the new version and publish it.
+
+The cover art is in `gxgames/cover_1920x1080.png`. It was generated with a local AI image model, and the title was added with code.
