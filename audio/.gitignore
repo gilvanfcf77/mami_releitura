@@ -1,0 +1,2 @@
+# Os .wav gerados ja estao em gms2/sounds/; rode make_sounds.py para recria-los
+*.wav

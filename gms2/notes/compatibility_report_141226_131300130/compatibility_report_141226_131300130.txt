@@ -1,0 +1,7 @@
+Converting GML script: C:\Users\Gilvan\Documents\Projects\mami_releitura\mvc\objects\obj_player\Create_0.gml
+Converted description /// @description Initialize Variables
+
+Game speed set to 30
+Added compatibility script 'instance\instance_create.gml'
+Added compatibility script 'object\object_get_depth.gml'
+Added compatibility script '__global_object_depths.gml'

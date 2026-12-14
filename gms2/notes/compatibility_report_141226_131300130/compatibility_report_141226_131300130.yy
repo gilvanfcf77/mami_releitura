@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"compatibility_report_141226_131300130",
+  "name":"compatibility_report_141226_131300130",
+  "parent":{
+    "name":"Notes",
+    "path":"folders/Notes.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
