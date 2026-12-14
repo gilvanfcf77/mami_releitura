@@ -4,11 +4,13 @@ Reinterpretation of the game Tax Avoiders, made with GameMaker Studio. You catch
 
 ## Technology
 
-- **GameMaker Studio 1.x:** the project is stored in the `.gmx` format, and its logic is written in GML, GameMaker's scripting language.
+- **GameMaker:** the game logic is written in GML, GameMaker's scripting language. The repository has two copies of the project:
+  - `gms2/`: the current project, for the current GameMaker (tested on LTS 2026; converted from the original with GameMaker's ProjectTool). Use this one.
+  - root folder: the original GameMaker Studio 1.x project, in the `.gmx` format, kept for reference.
 - **Objects and events:** each game element is an object that reacts to events:
   - **Step** runs player input, gravity, collision and spawning on every frame.
   - **Collision** applies the effects of money, taxes and hearts.
-  - **Draw GUI** shows the coin and life counters.
+  - **Draw GUI** shows the coin and life counters, the controls on the home screen and the blinking "press space" prompts.
 - **Global variables:** `global.coins` and `global.lifes` keep the score and lives.
 - **Random spawning:** on each step, `obj_controll` has a 2% chance of creating money, a 2% chance of creating a tax and a 0.2% chance of creating a heart, at a random horizontal position.
 - **Rooms:** `Start`, `Game` and `Over` are the home, gameplay and game over screens, at 800x600 and 30 steps per second.
@@ -30,6 +32,14 @@ Reinterpretation of the game Tax Avoiders, made with GameMaker Studio. You catch
 
 ## Running the game
 
-1. Install GameMaker Studio 1.x. Newer versions of GameMaker may need to import and convert the project.
-2. Open `JogoMami.project.gmx`.
-3. Run the game from the IDE.
+1. Install GameMaker (the free version is enough).
+2. Open `gms2/JogoMami.yyp`.
+3. Run the game from the IDE (F5).
+
+The original project (`JogoMami.project.gmx`, in the root folder) opens only in GameMaker Studio 1.x.
+
+## Publishing on GX.games
+
+1. In the IDE, set the target platform to **GX.games** and sign in with your Opera account.
+2. In **Game Options > GX.games**, create a new game.
+3. Click **Create Executable > Upload as Game**, then **Edit Game on Opera** to fill in the details and publish.
